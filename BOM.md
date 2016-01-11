@@ -1,4 +1,26 @@
 # Printed parts
+|Image|Name|Lot|Comments|
+|---|---|---|---|
+||[bodyA.stl](https://github.com/JavierIH/miniKame/blob/develop/parts/stl/bodyA.stl)|x1|   |
+||[bodyB.stl](https://github.com/JavierIH/miniKame/blob/develop/parts/stl/bodyB.stl)|x1|   |
+||[spacer.stl](https://github.com/JavierIH/miniKame/blob/develop/parts/stl/spacer.stl)|x4|   |
+||[leftBracket.stl]|x2||
+||[rightBracket.stl]|x2||
+||[legA.stl](https://github.com/JavierIH/miniKame/blob/develop/parts/stl/legA.stl)|x4||
+||[leftLegB.stl]|x2||
+||[rightLegB.stl]|x2||
+||[foot.stl](https://github.com/JavierIH/miniKame/blob/develop/parts/stl/foot.stl)|x4||
 # Electronic
-# Bolts and nuts
+
+# Hardware
+|Image|Name|Lot|Comments|
+|---|---|---|---|
+||M2 4mm Hex bolt|x4|Included with servos|
+||M2 6mm Hex bolt|x32||
+||M3 8mm Hex bolt|x10||
+||M3 30mm Hex bolt|x12||
+||M3 nut|x4||
+||M3 nyloc nut|x18||
+||F693ZZ Bearings|x8||
+|||||
 # Miscellaneous
