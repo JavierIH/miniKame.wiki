@@ -25,7 +25,7 @@
 |<img src="https://www.diy-india.com/shop/5-thickbox_default/m3-allen-head-bolt-socket-head-bolt.jpg" width="150" align="center">|M3 30mm Hex bolt|x12||
 |<img src="http://www.rshelectronics.co.uk/img/p/518-611-large.jpg" width="150" align="center">|M3 nut|x4||
 |<img src="http://www.oxfordnutbolt.com/images/big/pic2.jpg" width="150" align="center">|M3 nyloc nut|x18||
-|<img src="http://www.avidrc.com/shop/images/products/large_819_F693ZZ_3x8x4.jpg" width="150" align="center">|F693ZZ Bearings|x8||
+|<img src="http://www.avidrc.com/shop/images/products/large_819_F693ZZ_3x8x4.jpg" width="150" align="center">|F693ZZ Bearings|x8| They can be replaced by equivalent 3d printed bushings|
 # Miscellaneous
 |Image|Name|Lot|Comments|
 |---|---|---|---|
