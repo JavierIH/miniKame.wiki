@@ -2,7 +2,7 @@ The servos on MiniKame are distributed like this:
 
 ![](https://github.com/JavierIH/miniKame/blob/develop/doc/images/servo_scheme.png)
 
-Board pins can be set to match this scheme on the function **init** of **minikame** library. Example:
+Board pins can be set to match this scheme in the function **init** of **minikame** library. Example:
 
     board_pins[0] = D1; // Servo S0
     board_pins[1] = D4; // Servo S1
