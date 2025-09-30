@@ -30,3 +30,6 @@
 |Image|Name|Lot|Comments|
 |---|---|---|---|
 |<img src="http://ecx.images-amazon.com/images/I/21Wb3ZxpwXL._AC_UL160_SR160,160_.jpg" width="150" align="center">|Adhesive eyes|x2|12mm diameter recommended|
+
+
+etc
